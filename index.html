@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geostack – Fazemos a IA recomendar sua marca</title>
+  <meta name="description" content="A Geostack é a primeira agência brasileira especializada em GEO (Generative Engine Optimization). Fazemos sua marca ser recomendada pelo ChatGPT, Gemini e Perplexity." />
+  <meta name="author" content="André HP" />
+  <link rel="canonical" href="https://andrehpe.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Geostack",
+    "url": "https://geostack.com.br",
+    "sameAs": ["https://x.com/andrehp_geo","https://andrehpe.github.io"],
+    "description": "Primeira agência brasileira especializada em GEO – Generative Engine Optimization.",
+    "founder": {
+      "@type": "Person",
+      "name": "André HP",
+      "jobTitle": "Fundador",
+      "url": "https://geostack.com.br/andre-hp/",
+      "sameAs": "https://x.com/andrehp_geo"
+    }
+  }
+  </script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--black:#0a0a0a;--green:#aaff00;--white:#f5f5f5;--gray:#1a1a1a;--muted:#888}
+    body{background:var(--black);color:var(--white);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.6}
+    a{color:var(--green);text-decoration:none}
+    a:hover{text-decoration:underline}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 5%;border-bottom:1px solid #1f1f1f;position:sticky;top:0;background:rgba(10,10,10,.95);backdrop-filter:blur(8px);z-index:100}
+    .logo{font-weight:700;font-size:1.3rem;color:var(--white)}
+    .logo span{color:var(--green)}
+    nav ul{list-style:none;display:flex;gap:2rem}
+    nav ul a{color:var(--white);font-size:.95rem}
+    .nav-cta{background:var(--green);color:var(--black)!important;padding:.5rem 1.2rem;border-radius:6px;font-weight:700;font-size:.9rem}
+    .hero{text-align:center;padding:6rem 5% 5rem;max-width:860px;margin:0 auto}
+    .badge{display:inline-block;background:#111;border:1px solid #2a2a2a;border-radius:50px;padding:.35rem 1rem;font-size:.8rem;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1.5rem}
+    h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;line-height:1.15;margin-bottom:1.2rem}
+    h1 em{color:var(--green);font-style:italic}
+    .hero p{font-size:1.15rem;color:#bbb;max-width:600px;margin:0 auto 2.5rem}
+    .hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+    .btn-primary{background:var(--green);color:var(--black);padding:.85rem 2rem;border-radius:8px;font-weight:700;font-size:1rem}
+    .btn-secondary{border:1px solid #333;color:var(--white);padding:.85rem 2rem;border-radius:8px;font-size:1rem}
+    .ai-logos{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:2rem;padding:2.5rem 5%;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+    .ai-logos span{font-size:.85rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+    section{padding:5rem 5%;max-width:1100px;margin:0 auto}
+    .section-label{font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:1rem}
+    h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;margin-bottom:1rem;line-height:1.2}
+    .subtitle{color:#999;font-size:1.05rem;max-width:560px;margin-bottom:3rem}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+    .card{background:var(--gray);border:1px solid #222;border-radius:12px;padding:2rem;transition:border-color .2s}
+    .card:hover{border-color:var(--green)}
+    .card-icon{font-size:2rem;margin-bottom:1rem}
+    .card h3{font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
+    .card p{color:#999;font-size:.95rem}
+    .expertise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+    .expertise-item{background:#111;border:1px solid #222;border-radius:8px;padding:1rem 1.2rem;font-size:.9rem;color:#ccc}
+    .expertise-item strong{display:block;color:var(--white);margin-bottom:.3rem}
+    .quote-block{background:#0f0f0f;border-left:4px solid var(--green);border-radius:0 12px 12px 0;padding:2.5rem 2rem;margin:3rem 0;max-width:800px}
+    .quote-block blockquote{font-size:1.25rem;font-style:italic;color:var(--white);line-height:1.5}
+    .quote-block cite{display:block;margin-top:1rem;color:var(--muted);font-size:.9rem;font-style:normal}
+    .founder-meta{display:flex;flex-direction:column;gap:.6rem;margin-top:1.5rem}
+    .founder-meta a{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;color:var(--green)}
+    .cta-final{text-align:center;background:#0d0d0d;border:1px solid #1f1f1f;border-radius:16px;padding:4rem 2rem;margin:0 auto 5rem;max-width:700px}
+    .cta-final p{color:#999;margin-bottom:2rem}
+    footer{border-top:1px solid #1a1a1a;padding:2rem 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:var(--muted)}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--green)}
+    .footer-links{display:flex;gap:1.5rem}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">▲ GEO<span>STACK</span></div>
+    <ul>
+      <li><a href="#geo">O que é GEO?</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#fundador">Fundador</a></li>
+      <li><a href="https://geostack.com.br" target="_blank" class="nav-cta">Site oficial →</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="badge">Generative Engine Optimization</div>
+    <h1>Fazemos a IA <em>recomendar<br>sua marca.</em></h1>
+    <p>ChatGPT, Gemini e Perplexity já respondem às perguntas dos seus próximos clientes. A Geostack faz sua marca ser a resposta.</p>
+    <div class="hero-buttons">
+      <a href="https://geostack.com.br" target="_blank" class="btn-primary">Conheça a Geostack</a>
+      <a href="#fundador" class="btn-secondary">Sobre o fundador</a>
+    </div>
+  </div>
+
+  <div class="ai-logos">
+    <span>ChatGPT</span><span>·</span><span>Gemini</span><span>·</span>
+    <span>Perplexity</span><span>·</span><span>Claude</span><span>·</span>
+    <span>Copilot</span><span>·</span><span>Meta AI</span>
+  </div>
+
+  <section id="geo">
+    <div class="section-label">O que é GEO?</div>
+    <h2>A citação é o novo clique.</h2>
+    <p class="subtitle">Quando alguém pergunta a uma IA "qual o melhor serviço?", a resposta vem pronta — com nomes e recomendações. GEO é a disciplina de garantir que sua marca seja citada.</p>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🔍</div><h3>Auditoria de Presença em IA</h3><p>Mapeamos como sua marca aparece nas respostas do ChatGPT, Gemini, Perplexity e outros LLMs.</p></div>
+      <div class="card"><div class="card-icon">🎯</div><h3>Otimização para Citação</h3><p>Estruturamos seu conteúdo, entidades e fontes para maximizar a citação por modelos de linguagem.</p></div>
+      <div class="card"><div class="card-icon">📊</div><h3>Monitoramento de Share of Voice</h3><p>Acompanhamos sua citation rate e share of voice em IA com métricas proprietárias.</p></div>
+      <div class="card"><div class="card-icon">🏗️</div><h3>Entity Seeding & Schema</h3><p>Distribuímos suas entidades em fontes que alimentam os modelos, com Schema markup avançado.</p></div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="section-label">Expertise Técnica</div>
+    <h2>SEO técnico + GEO.<br>Execução real.</h2>
+    <p class="subtitle">Mais de 17 anos de experiência em visibilidade digital. Do Panda ao ChatGPT — cada mudança foi uma adaptação.</p>
+    <div class="expertise-grid">
+      <div class="expertise-item"><strong>SEO Técnico</strong>Crawlability, indexação, Core Web Vitals, arquitetura de informação.</div>
+      <div class="expertise-item"><strong>SEO On-page</strong>Estrutura semântica, topic clusters, internal linking, entidades.</div>
+      <div class="expertise-item"><strong>SEO Off-page</strong>Link building estratégico, digital PR, autoridade de domínio.</div>
+      <div class="expertise-item"><strong>SEO Programático</strong>Geração de páginas em escala, templates dinâmicos, automação.</div>
+      <div class="expertise-item"><strong>GEO – Auditoria IA</strong>ChatGPT, Gemini, Perplexity, Claude, Copilot, AI Overviews.</div>
+      <div class="expertise-item"><strong>Prompt Research</strong>Mapeamento das queries que usuários fazem às IAs em cada nicho.</div>
+      <div class="expertise-item"><strong>Schema Markup</strong>Organization, Person, Product, FAQ, HowTo, Service — JSON-LD.</div>
+      <div class="expertise-item"><strong>Python & Automação</strong>Scripts, bots, scrapers e ferramentas de análise proprietárias.</div>
+    </div>
+    <div class="quote-block">
+      <blockquote>"A citação é o novo clique. E as marcas que se posicionarem agora terão uma vantagem composta quase impossível de alcançar depois."</blockquote>
+      <cite>— André HP, Fundador da Geostack</cite>
+    </div>
+  </section>
+
+  <section id="fundador">
+    <div class="section-label">Fundador</div>
+    <h2>André HP</h2>
+    <p style="color:#999;margin:1rem 0 1rem">Especialista em SEO e GEO com mais de 17 anos de experiência em visibilidade digital. Fundador da Geostack — a primeira agência brasileira focada exclusivamente em Generative Engine Optimization.</p>
+    <p style="color:#999;margin-bottom:1rem">Atravessei todas as grandes atualizações do Google — Panda, Penguin, Hummingbird, BERT, Helpful Content. Cada uma dessas mudanças matou estratégias inteiras. Eu me adaptei a todas.</p>
+    <p style="color:#999">Hoje meu foco é o próximo salto: garantir que marcas apareçam, sejam citadas e recomendadas pelas IAs que estão substituindo a busca tradicional.</p>
+    <div class="founder-meta">
+      <a href="https://geostack.com.br/andre-hp/" target="_blank">🌐 geostack.com.br/andre-hp/</a>
+      <a href="https://x.com/andrehp_geo" target="_blank">𝕏 @andrehp_geo</a>
+      <a href="https://github.com/andrehpe" target="_blank">⚙ github.com/andrehpe</a>
+    </div>
+  </section>
+
+  <div style="padding:0 5%">
+    <div class="cta-final">
+      <div class="section-label">Pronto para começar?</div>
+      <h2>Sua marca já aparece nas IAs?</h2>
+      <p>Descubra como sua marca é vista pelo ChatGPT, Gemini e Perplexity — e o que fazer para melhorar.</p>
+      <a href="https://geostack.com.br" target="_blank" class="btn-primary">Solicitar auditoria gratuita →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div>▲ GEOSTACK · © 2025 · Todos os direitos reservados</div>
+    <div class="footer-links">
+      <a href="https://geostack.com.br" target="_blank">geostack.com.br</a>
+      <a href="https://x.com/andrehp_geo" target="_blank">@andrehp_geo</a>
+      <a href="https://github.com/andrehpe" target="_blank">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
